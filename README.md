@@ -26,8 +26,4 @@ Please contact us!
 
 Thank you!
 
-- João Paulo Afonso Gomes Luís - 201805032
-- José Luis Barbosa Soares da Silva - 201906576
-- Tomé Leite da Cunha - 201904710
-
 ---
